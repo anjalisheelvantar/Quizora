@@ -1,0 +1,338 @@
+
+.student-shell {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 78% 2%, rgba(105, 72, 220, .19), transparent 31%),
+    radial-gradient(ellipse at 34% 48%, rgba(32, 125, 190, .09), transparent 34%),
+    #080b18;
+  color: #f4f5ff;
+  font-family: "DM Sans", "Inter", sans-serif;
+}
+
+.student-shell-sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  z-index: 1001;
+  display: flex;
+  flex-direction: column;
+  width: 255px;
+  height: 100vh;
+  padding: 25px 18px;
+  overflow: hidden;
+  background: linear-gradient(180deg, #10152b, #0b1021);
+  border-right: 1px solid rgba(147, 157, 255, .14);
+  box-shadow: 14px 0 45px rgba(0, 0, 0, .2);
+  transform: translateX(-100%);
+  transition: transform .28s ease;
+}
+
+.student-shell-sidebar.open {
+  transform: translateX(0);
+}
+
+.student-shell-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 35px;
+  padding: 0 7px;
+}
+
+.student-shell-brand-icon {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 12px;
+  color: white;
+  background: linear-gradient(135deg, #9b7bff, #4b9cff);
+  box-shadow: 0 0 24px rgba(137, 104, 255, .42);
+}
+
+.student-shell-brand > span {
+  color: #f5f4ff;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.student-shell-brand > span span {
+  color: #a994ff;
+}
+
+.student-shell-close {
+  display: grid;
+  place-items: center;
+  margin-left: auto;
+  padding: 7px;
+  border: 0;
+  border-radius: 8px;
+  color: #c5c9e5;
+  background: transparent;
+  cursor: pointer;
+}
+
+.student-shell-close:hover {
+  color: white;
+  background: rgba(255,255,255,.08);
+}
+
+.student-shell-section-label {
+  padding: 0 12px;
+  margin-bottom: 14px;
+  color: #68749b;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.student-shell-nav {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  flex-direction: column;
+  gap: 6px;
+  overflow-y: auto;
+  padding-right: 5px;
+  scrollbar-width: thin;
+  scrollbar-color: #64748b transparent;
+}
+
+.student-shell-nav::-webkit-scrollbar {
+  width: 5px;
+}
+
+.student-shell-nav::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background: #64748b;
+}
+
+.student-shell-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-height: 46px;
+  padding: 0 13px;
+  flex-shrink: 0;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  color: #9aa5c6;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  transition: .2s ease;
+}
+
+.student-shell-nav-item svg {
+  flex-shrink: 0;
+}
+
+.student-shell-nav-item:hover {
+  color: white;
+  background: rgba(130, 117, 255, .10);
+  border-color: rgba(151, 137, 255, .16);
+  transform: translateX(3px);
+}
+
+.student-shell-nav-item.active {
+  color: white;
+  background: linear-gradient(
+    105deg,
+    rgba(132, 103, 255, .25),
+    rgba(71, 139, 244, .11)
+  );
+  border-color: rgba(157, 139, 255, .32);
+  box-shadow: inset 3px 0 #a58bff;
+}
+
+.student-shell-nav-item.active svg {
+  color: #b6a4ff;
+}
+
+.student-shell-bottom {
+  flex-shrink: 0;
+  margin-top: 15px;
+}
+
+.student-shell-help {
+  padding: 14px;
+  margin-bottom: 12px;
+  border: 1px solid rgba(154, 145, 255, .2);
+  border-radius: 13px;
+  background: linear-gradient(
+    145deg,
+    rgba(111, 87, 211, .18),
+    rgba(34, 63, 111, .18)
+  );
+}
+
+.student-shell-help-icon {
+  display: grid;
+  place-items: center;
+  width: 33px;
+  height: 33px;
+  margin-bottom: 9px;
+  border-radius: 9px;
+  color: #c0afff;
+  background: rgba(150, 126, 255, .2);
+}
+
+.student-shell-help strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #f2f0ff;
+  font-size: 12px;
+}
+
+.student-shell-help p {
+  margin: 0;
+  color: #98a4c4;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.student-shell-logout {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 14px;
+  border: 0;
+  border-radius: 9px;
+  color: #98a4c4;
+  background: transparent;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.student-shell-logout:hover {
+  color: white;
+  background: rgba(255,255,255,.07);
+}
+
+.student-shell-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  border: 0;
+  background: rgba(3, 6, 18, .72);
+  backdrop-filter: blur(3px);
+  cursor: pointer;
+}
+
+.student-shell-main {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.student-shell-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 76px;
+  padding: 0 35px;
+  border-bottom: 1px solid rgba(157, 170, 255, .12);
+  background: rgba(9, 13, 28, .88);
+  backdrop-filter: blur(18px);
+}
+
+.student-shell-topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+
+.student-shell-menu-button {
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  border: 1px solid rgba(160, 169, 255, .2);
+  border-radius: 11px;
+  color: #e6eaff;
+  background: rgba(255,255,255,.045);
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.student-shell-menu-button:hover {
+  color: white;
+  background: rgba(143, 116, 255, .18);
+  border-color: rgba(160, 169, 255, .4);
+}
+
+.student-shell-breadcrumb {
+  display: block;
+  margin-bottom: 4px;
+  color: #7180a5;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+}
+
+.student-shell-topbar-left strong {
+  color: #f1f3ff;
+  font-size: 14px;
+}
+
+.student-shell-user {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.student-shell-avatar {
+  display: grid;
+  place-items: center;
+  width: 39px;
+  height: 39px;
+  border-radius: 50%;
+  color: white;
+  background: linear-gradient(135deg, #9273ff, #4b9fe9);
+  font-weight: 800;
+}
+
+.student-shell-user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.student-shell-user-info strong {
+  color: #f1f3ff;
+  font-size: 12px;
+}
+
+.student-shell-user-info span {
+  color: #8491b2;
+  font-size: 10px;
+}
+
+.student-shell-page {
+  min-height: calc(100vh - 76px);
+}
+
+@media (max-width: 600px) {
+  .student-shell-topbar {
+    min-height: 66px;
+    padding: 0 15px;
+  }
+
+  .student-shell-topbar-left {
+    gap: 11px;
+  }
+
+  .student-shell-user-info {
+    display: none;
+  }
+
+  .student-shell-page {
+    min-height: calc(100vh - 66px);
+  }
+}

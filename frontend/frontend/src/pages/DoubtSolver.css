@@ -1,0 +1,1213 @@
+
+/* =========================================
+   QUIZORA - AI DOUBT SOLVER
+   Premium Dark Purple UI
+========================================= */
+
+.doubt-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 10% 5%, rgba(111, 76, 220, 0.16), transparent 30%),
+    radial-gradient(circle at 90% 35%, rgba(51, 87, 190, 0.12), transparent 30%),
+    #090b18;
+  color: #eef0ff;
+  font-family: inherit;
+}
+
+/* TOP NAVIGATION */
+
+.doubt-topbar {
+  height: 72px;
+  padding: 0 6%;
+  background: rgba(13, 15, 31, 0.92);
+  border-bottom: 1px solid rgba(151, 133, 255, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(18px);
+}
+
+.doubt-back-button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #a9abc9;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.doubt-back-button:hover {
+  color: #b69aff;
+}
+
+.doubt-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 21px;
+  letter-spacing: -0.7px;
+  color: #f3f0ff;
+}
+
+.doubt-brand > strong > span {
+  color: #a78bfa;
+}
+
+.doubt-brand-icon {
+  width: 38px;
+  height: 38px;
+  background: linear-gradient(135deg, #7955e9, #4935a5);
+  color: white;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(121, 85, 233, 0.3);
+}
+
+.doubt-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #c7c5df;
+}
+
+.doubt-user-avatar {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #8d70ed, #5140ae);
+  color: white;
+  font-weight: 700;
+}
+
+/* MAIN SECTION */
+
+.doubt-main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 42px 24px 60px;
+}
+
+.doubt-heading {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.doubt-heading-icon {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 16px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #7955e9, #4935a5);
+  color: white;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(121, 85, 233, 0.3);
+}
+
+.doubt-eyebrow {
+  color: #a78bfa;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.doubt-heading h1 {
+  margin: 10px 0;
+  font-size: clamp(29px, 4vw, 42px);
+  font-weight: 850;
+  letter-spacing: -1.5px;
+  color: #f3f0ff;
+}
+
+.doubt-heading > p {
+  max-width: 590px;
+  margin: 0 auto;
+  color: #999bb9;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.doubt-feature-tags {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.doubt-feature-tags span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 14px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(160, 143, 255, 0.16);
+  border-radius: 30px;
+  color: #c0bedb;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.doubt-feature-tags svg {
+  color: #a78bfa;
+}
+
+/* CHAT CONTAINER */
+
+.doubt-chat-card {
+  background: rgba(17, 19, 39, 0.94);
+  border: 1px solid rgba(151, 133, 255, 0.19);
+  border-radius: 21px;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+.doubt-chat-header {
+  min-height: 76px;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(151, 133, 255, 0.13);
+  background: rgba(255, 255, 255, 0.015);
+}
+
+.doubt-chat-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.doubt-bot-avatar {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #7955e9, #4935a5);
+  color: white;
+  border-radius: 14px;
+  box-shadow: 0 5px 18px rgba(121, 85, 233, 0.25);
+}
+
+.doubt-chat-title > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.doubt-chat-title strong {
+  font-size: 14px;
+  color: #f1efff;
+}
+
+.doubt-chat-title span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #9294b2;
+  font-size: 11px;
+}
+
+.doubt-chat-title span i {
+  width: 7px;
+  height: 7px;
+  background: #35d69a;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(53, 214, 154, 0.6);
+}
+
+.doubt-clear-button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid rgba(151, 133, 255, 0.2);
+  background: rgba(255, 255, 255, 0.035);
+  color: #aaa9c7;
+  padding: 9px 13px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.doubt-clear-button:hover:not(:disabled) {
+  color: #ff8194;
+  border-color: rgba(255, 100, 130, 0.4);
+  background: rgba(255, 100, 130, 0.08);
+}
+
+.doubt-clear-button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+/* CHAT MESSAGES */
+
+.doubt-messages {
+  min-height: 370px;
+  max-height: 560px;
+  overflow-y: auto;
+  padding: 27px;
+  background: rgba(9, 11, 25, 0.55);
+  scrollbar-width: thin;
+  scrollbar-color: #51418e transparent;
+}
+
+.doubt-messages::-webkit-scrollbar {
+  width: 6px;
+}
+
+.doubt-messages::-webkit-scrollbar-thumb {
+  background: #51418e;
+  border-radius: 10px;
+}
+
+.doubt-welcome {
+  max-width: 590px;
+  margin: 18px auto;
+  text-align: center;
+}
+
+.doubt-welcome-icon {
+  width: 68px;
+  height: 68px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 18px;
+  background: rgba(121, 85, 233, 0.15);
+  border: 1px solid rgba(167, 139, 250, 0.2);
+  color: #b49aff;
+  border-radius: 21px;
+  box-shadow: 0 0 35px rgba(121, 85, 233, 0.13);
+}
+
+.doubt-welcome h2 {
+  font-size: 21px;
+  color: #f0edff;
+  margin: 0 0 10px;
+}
+
+.doubt-welcome > p {
+  color: #9698b6;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0 auto 26px;
+}
+
+.doubt-suggestions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+  text-align: left;
+}
+
+.doubt-suggestions > span {
+  color: #8d8eac;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  margin-bottom: 3px;
+}
+
+.doubt-suggestions button {
+  min-height: 45px;
+  padding: 11px 14px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(151, 133, 255, 0.14);
+  border-radius: 11px;
+  color: #c5c3df;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.doubt-suggestions button svg {
+  flex-shrink: 0;
+  color: #a78bfa;
+}
+
+.doubt-suggestions button:hover:not(:disabled) {
+  border-color: #8066db;
+  background: rgba(121, 85, 233, 0.12);
+  transform: translateX(3px);
+}
+
+.doubt-suggestions button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.doubt-message-list {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.doubt-message,
+.doubt-typing {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  max-width: 90%;
+}
+
+.user-message {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+
+.ai-message {
+  align-self: flex-start;
+}
+
+.message-avatar {
+  width: 37px;
+  height: 37px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #7955e9, #4935a5);
+  color: white;
+}
+
+.user-message .message-avatar {
+  background: linear-gradient(135deg, #4276d9, #344caa);
+}
+
+.message-body {
+  min-width: 0;
+}
+
+.message-author {
+  display: block;
+  margin-bottom: 7px;
+  color: #9293b1;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+}
+
+.user-message .message-author {
+  text-align: right;
+}
+
+.message-content {
+  padding: 15px 17px;
+  background: #191b35;
+  border: 1px solid rgba(151, 133, 255, 0.16);
+  border-radius: 4px 15px 15px 15px;
+  color: #d0cee5;
+  font-size: 13px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.user-message .message-content {
+  background: linear-gradient(135deg, #7555df, #5540b7);
+  border-color: transparent;
+  color: #ffffff;
+  border-radius: 15px 4px 15px 15px;
+}
+
+.message-content p {
+  margin: 0 0 9px;
+}
+
+.message-content p:last-child {
+  margin-bottom: 0;
+}
+
+.message-content h3,
+.message-content h4 {
+  color: #c6b6ff;
+  margin: 14px 0 8px;
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.user-message .message-content h3,
+.user-message .message-content h4 {
+  color: #ffffff;
+}
+
+.answer-bullet {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 6px 0;
+}
+
+.answer-bullet > span:first-child {
+  flex-shrink: 0;
+  color: #ac91ff;
+  font-weight: 800;
+}
+
+.user-message .answer-bullet > span:first-child {
+  color: #ffffff;
+}
+
+.answer-line-space {
+  height: 8px;
+}
+
+/* AI THINKING ANIMATION */
+
+.doubt-typing {
+  margin-top: 22px;
+}
+
+.typing-content {
+  padding: 12px 16px;
+  background: #191b35;
+  border: 1px solid rgba(151, 133, 255, 0.16);
+  border-radius: 4px 14px 14px 14px;
+}
+
+.typing-content strong {
+  color: #b6a4f4;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.typing-dots {
+  display: flex;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.typing-dots span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #a78bfa;
+  animation: doubt-bounce 1s infinite ease-in-out;
+}
+
+.typing-dots span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.typing-dots span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+@keyframes doubt-bounce {
+  0%, 60%, 100% {
+    transform: translateY(0);
+    opacity: 0.45;
+  }
+  30% {
+    transform: translateY(-5px);
+    opacity: 1;
+  }
+}
+
+/* ERRORS */
+
+.doubt-error {
+  margin: 0 24px 12px;
+  padding: 12px 14px;
+  background: rgba(220, 70, 90, 0.1);
+  border: 1px solid rgba(255, 100, 120, 0.22);
+  border-radius: 9px;
+  color: #ff9aa8;
+  font-size: 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.doubt-error button {
+  border: none;
+  background: transparent;
+  color: #ff9aa8;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* INPUT AREA */
+
+.doubt-input-area {
+  padding: 19px 24px 16px;
+  border-top: 1px solid rgba(151, 133, 255, 0.14);
+  background: #111329;
+}
+
+.doubt-subject-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 13px;
+}
+
+.doubt-subject-row label {
+  font-size: 10px;
+  color: #9293b2;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.doubt-subject-row select {
+  padding: 8px 12px;
+  border: 1px solid rgba(151, 133, 255, 0.2);
+  border-radius: 9px;
+  background: #1b1d39;
+  color: #d0c8f4;
+  font-size: 12px;
+  outline: none;
+  cursor: pointer;
+}
+
+.doubt-subject-row select:focus {
+  border-color: #9274ee;
+}
+
+.doubt-subject-row select option {
+  background: #17192e;
+  color: #ffffff;
+}
+
+.doubt-input-box {
+  border: 1px solid rgba(151, 133, 255, 0.2);
+  border-radius: 14px;
+  padding: 13px 15px 11px;
+  background: #17192f;
+  transition: 0.2s;
+}
+
+.doubt-input-box:focus-within {
+  border-color: #9274ee;
+  box-shadow: 0 0 0 3px rgba(121, 86, 232, 0.12);
+}
+
+.doubt-input-box textarea {
+  width: 100%;
+  min-height: 65px;
+  resize: vertical;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #eeecff;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.doubt-input-box textarea::placeholder {
+  color: #777994;
+}
+
+.doubt-input-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.doubt-input-footer > span {
+  color: #8586a4;
+  font-size: 10px;
+}
+
+.doubt-input-footer button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #805ce9, #5c43c6);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+  box-shadow: 0 5px 18px rgba(121, 85, 233, 0.2);
+}
+
+.doubt-input-footer button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #9474f5, #7055d8);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(121, 85, 233, 0.3);
+}
+
+.doubt-input-footer button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.doubt-spinner {
+  animation: doubt-spin 1s linear infinite;
+}
+
+@keyframes doubt-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.doubt-disclaimer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin: 13px 0 0;
+  color: #777994;
+  font-size: 10px;
+  text-align: center;
+}
+
+.doubt-disclaimer svg {
+  color: #a78bfa;
+}
+
+/* CAMERA AND IMAGE SCANNING */
+
+.doubt-scan-tools {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 14px 0;
+  flex-wrap: wrap;
+}
+
+.doubt-scan-button,
+.doubt-upload-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border: 1px solid rgba(151, 133, 255, 0.2);
+  border-radius: 10px;
+  background: #1a1c37;
+  color: #c0adff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.doubt-scan-button:hover,
+.doubt-upload-button:hover {
+  background: rgba(121, 85, 233, 0.16);
+  border-color: #8066db;
+  transform: translateY(-1px);
+}
+
+.doubt-scan-button:disabled,
+.doubt-upload-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.doubt-scan-preview {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 14px;
+  margin: 10px 0 14px;
+  background: #191b35;
+  border: 1px solid rgba(151, 133, 255, 0.2);
+  border-radius: 13px;
+}
+
+.doubt-scan-preview-image {
+  width: 85px;
+  height: 85px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #242640;
+}
+
+.doubt-scan-preview-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.doubt-scan-preview-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.doubt-scan-preview-info strong {
+  color: #eeeaff;
+  font-size: 14px;
+}
+
+.doubt-scan-preview-info > span {
+  color: #999bb9;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.doubt-scan-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 7px;
+  flex-wrap: wrap;
+}
+
+.doubt-scan-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  background: #7655df;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.doubt-scan-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.doubt-scan-actions .doubt-remove-image {
+  background: #292b46;
+  color: #c0bfd8;
+}
+
+.doubt-scan-progress {
+  width: 100%;
+  height: 6px;
+  margin-top: 8px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #292b46;
+}
+
+.doubt-scan-progress div {
+  height: 100%;
+  background: linear-gradient(90deg, #7955e9, #b69aff);
+  border-radius: inherit;
+  transition: width 0.2s ease;
+}
+
+.doubt-scan-error {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  margin: 8px 0;
+  border-radius: 9px;
+  background: rgba(220, 70, 90, 0.1);
+  border: 1px solid rgba(255, 100, 120, 0.17);
+  color: #ff9aa8;
+  font-size: 12px;
+}
+
+.doubt-scan-error button {
+  border: none;
+  background: transparent;
+  color: #ff9aa8;
+  font-weight: 600;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* DOCUMENT UPLOAD */
+
+.doubt-document-preview {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 15px;
+  margin: 12px 0;
+  border: 1px solid rgba(151, 133, 255, 0.2);
+  border-radius: 12px;
+  background: #191b35;
+}
+
+.doubt-document-icon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 10px;
+  color: #b49aff;
+  background: rgba(121, 85, 233, 0.16);
+}
+
+.doubt-document-info {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.doubt-document-info strong {
+  font-size: 13px;
+  color: #e9e6ff;
+  overflow-wrap: anywhere;
+}
+
+.doubt-document-info span,
+.doubt-document-info small {
+  font-size: 11px;
+  color: #9698b6;
+}
+
+.doubt-document-preview > button {
+  border: none;
+  background: transparent;
+  color: #9698b6;
+  cursor: pointer;
+  padding: 7px;
+}
+
+.doubt-document-preview > button:hover {
+  color: #ff8194;
+}
+
+.doubt-document-loading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 10px 0;
+  color: #b49aff;
+  font-size: 13px;
+}
+
+.doubt-attachment-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 9px;
+  color: #e2d8ff;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+/* LIVE WEBCAM MODAL */
+
+.doubt-camera-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(4, 5, 16, 0.84);
+  backdrop-filter: blur(9px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.doubt-camera-modal {
+  width: 100%;
+  max-width: 650px;
+  background: #17192f;
+  border: 1px solid rgba(151, 133, 255, 0.23);
+  border-radius: 19px;
+  padding: 23px;
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.5);
+}
+
+.doubt-camera-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.doubt-camera-header > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #b49aff;
+  font-size: 18px;
+}
+
+.doubt-camera-header > button {
+  border: 1px solid rgba(151, 133, 255, 0.15);
+  background: #252743;
+  color: #c5c2e3;
+  border-radius: 8px;
+  padding: 8px;
+  cursor: pointer;
+  display: flex;
+}
+
+.doubt-camera-header > button:hover {
+  color: #ff8194;
+}
+
+.doubt-camera-modal > p {
+  color: #999bb9;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 13px 0 17px;
+}
+
+.doubt-camera-video {
+  width: 100%;
+  background: #080a14;
+  border-radius: 13px;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border: 1px solid rgba(151, 133, 255, 0.15);
+}
+
+.doubt-camera-video video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.doubt-camera-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.doubt-camera-actions button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.doubt-camera-cancel {
+  background: #292b46;
+  border: 1px solid rgba(151, 133, 255, 0.15);
+  color: #c5c2df;
+}
+
+.doubt-camera-capture {
+  background: linear-gradient(135deg, #805ce9, #5c43c6);
+  border: none;
+  color: white;
+}
+
+.doubt-camera-capture:hover {
+  background: linear-gradient(135deg, #9474f5, #7055d8);
+  transform: translateY(-1px);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 650px) {
+  .doubt-topbar {
+    height: 64px;
+    padding: 0 15px;
+  }
+
+  .doubt-brand {
+    font-size: 18px;
+  }
+
+  .doubt-brand-icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .doubt-back-button {
+    font-size: 12px;
+    gap: 5px;
+  }
+
+  .doubt-user {
+    gap: 0;
+  }
+
+  .doubt-user > span {
+    display: none;
+  }
+
+  .doubt-main {
+    padding: 28px 12px 40px;
+  }
+
+  .doubt-heading {
+    margin-bottom: 22px;
+  }
+
+  .doubt-heading h1 {
+    font-size: 29px;
+  }
+
+  .doubt-heading > p {
+    font-size: 12px;
+  }
+
+  .doubt-feature-tags {
+    gap: 6px;
+  }
+
+  .doubt-feature-tags span {
+    padding: 7px 9px;
+    font-size: 10px;
+  }
+
+  .doubt-chat-card {
+    border-radius: 14px;
+  }
+
+  .doubt-chat-header {
+    min-height: 66px;
+    padding: 10px 12px;
+  }
+
+  .doubt-bot-avatar {
+    width: 37px;
+    height: 37px;
+  }
+
+  .doubt-chat-title strong {
+    font-size: 12px;
+  }
+
+  .doubt-clear-button {
+    padding: 8px;
+  }
+
+  .doubt-clear-button span {
+    display: none;
+  }
+
+  .doubt-messages {
+    min-height: 350px;
+    max-height: 500px;
+    padding: 17px 12px;
+  }
+
+  .doubt-welcome h2 {
+    font-size: 17px;
+  }
+
+  .doubt-welcome > p {
+    font-size: 12px;
+  }
+
+  .doubt-message,
+  .doubt-typing {
+    max-width: 100%;
+    gap: 8px;
+  }
+
+  .message-avatar {
+    width: 31px;
+    height: 31px;
+  }
+
+  .message-content {
+    padding: 11px;
+    font-size: 12px;
+  }
+
+  .doubt-input-area {
+    padding: 14px 12px;
+  }
+
+  .doubt-input-footer > span {
+    font-size: 9px;
+  }
+
+  .doubt-input-footer button {
+    padding: 9px 12px;
+  }
+
+  .doubt-disclaimer {
+    font-size: 9px;
+    line-height: 1.5;
+  }
+
+  .doubt-scan-preview {
+    align-items: flex-start;
+  }
+
+  .doubt-scan-preview-image {
+    width: 70px;
+    height: 70px;
+  }
+
+  .doubt-scan-tools {
+    gap: 8px;
+  }
+
+  .doubt-scan-button,
+  .doubt-upload-button {
+    flex: 1;
+    padding: 10px 8px;
+    font-size: 11px;
+  }
+
+  .doubt-document-preview {
+    padding: 10px;
+  }
+
+  .doubt-camera-modal {
+    padding: 15px;
+  }
+
+  .doubt-camera-actions button {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 380px) {
+  .doubt-feature-tags span {
+    font-size: 9px;
+  }
+
+  .doubt-input-footer {
+    align-items: flex-end;
+  }
+
+  .doubt-input-footer > span {
+    max-width: 180px;
+    line-height: 1.5;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .doubt-page *,
+  .doubt-page *::before,
+  .doubt-page *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
