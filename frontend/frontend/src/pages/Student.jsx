@@ -11,8 +11,7 @@ import "./Student.css";
 import SmartRecommendations from "../components/SmartRecommendations";
 import Announcements from "../components/Announcements";
 
-const API_URL = "http://localhost:5000/api";
-
+import { API_URL } from "../config";
 function Student() {
   const navigate = useNavigate();
 

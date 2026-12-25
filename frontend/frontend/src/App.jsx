@@ -18,8 +18,7 @@ import {
 } from "lucide-react";
 import "./App.css";
 
-const API_URL = "http://localhost:5000/api";
-
+import { API_URL } from "./config";
 function App() {
   const navigate = useNavigate();
 

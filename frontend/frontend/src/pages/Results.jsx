@@ -18,8 +18,7 @@ import {
 } from "lucide-react";
 import "./Results.css";
 
-const API_URL = "http://localhost:5000/api";
-
+import { API_URL } from "../config";
 export default function Results() {
   const navigate = useNavigate();
 

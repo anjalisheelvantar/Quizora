@@ -34,8 +34,7 @@ import {
 } from "lucide-react";
 import "./Teacher.css";
 import Announcements from "../components/Announcements";
-
-const API_URL = "http://localhost:5000/api";
+import { API_URL, SERVER_URL } from "../config";
 
 function Teacher() {
   const navigate = useNavigate();
@@ -1299,7 +1298,7 @@ async function submitGrade(event) {
 
     <div className="teacher-answer-pdf-actions">
       <a
-        href={`http://localhost:5000${assignment.attachment_path}`}
+        href={`${SERVER_URL}${assignment.attachment_path}`}
         target="_blank"
         rel="noreferrer"
       >
@@ -1308,7 +1307,7 @@ async function submitGrade(event) {
       </a>
 
       <a
-        href={`http://localhost:5000${assignment.attachment_path}`}
+        href={`${SERVER_URL}${assignment.attachment_path}`}
         download={assignment.attachment_name || "Question-Paper.pdf"}
       >
         <Download size={16} />
@@ -1503,7 +1502,7 @@ async function submitGrade(event) {
 
       <div className="teacher-answer-pdf-actions">
         <a
-          href={`http://localhost:5000${gradingSubmission.file_path}`}
+          href={`${SERVER_URL}${gradingSubmission.file_path}`}
           target="_blank"
           rel="noreferrer"
         >
@@ -1512,7 +1511,7 @@ async function submitGrade(event) {
         </a>
 
         <a
-          href={`http://localhost:5000${gradingSubmission.file_path}`}
+          href={`${SERVER_URL}${gradingSubmission.file_path}`}
           download={gradingSubmission.file_name || "Student-Answer.pdf"}
         >
           <Download size={16} />

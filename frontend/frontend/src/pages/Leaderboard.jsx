@@ -18,8 +18,7 @@ import {
 } from "lucide-react";
 import "./Leaderboard.css";
 
-const API_URL = "http://localhost:5000/api";
-
+import { API_URL } from "../config";
 function Leaderboard() {
   const navigate = useNavigate();
 

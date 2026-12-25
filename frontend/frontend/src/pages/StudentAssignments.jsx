@@ -18,8 +18,7 @@ import {
 } from "lucide-react";
 import "./StudentAssignments.css";
 
-const API_URL = "http://localhost:5000/api";
-const SERVER_URL = "http://localhost:5000";
+import { API_URL, SERVER_URL } from "../config";
 
 function StudentAssignments() {
   const navigate = useNavigate();

@@ -8,8 +8,7 @@ import {
 } from "lucide-react";
 import "./StudyPlanner.css";
 
-const API_URL = "http://localhost:5000/api";
-
+import { API_URL } from "../config";
 const todayString = () => {
   const date = new Date();
   const offset = date.getTimezoneOffset();

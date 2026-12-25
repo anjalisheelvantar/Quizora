@@ -3,8 +3,7 @@ import { useEffect, useState } from "react";
 import { Megaphone, RefreshCw, CalendarDays, Bell } from "lucide-react";
 import "./Announcements.css";
 
-const API_URL = "http://localhost:5000/api";
-
+import { API_URL } from "../config";
 export default function Announcements() {
   const [announcements, setAnnouncements] = useState([]);
   const [loading, setLoading] = useState(true);

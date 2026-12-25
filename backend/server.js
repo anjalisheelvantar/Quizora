@@ -104,7 +104,9 @@ app.use(
 
 const allowedOrigins = [
   "http://localhost:5173",
-  "http://localhost:4173"
+  "http://localhost:4173",
+  "https://quizora-ten-beta.vercel.app",
+  "https://quizora-q5gd4tszg-anjali-s-n-s-projects.vercel.app"
 ];
 
 app.use(cors({
@@ -115,14 +117,11 @@ app.use(cors({
       callback(new Error("Not allowed by CORS"));
     }
   },
-  credentials: true
-}));
-app.options(/.*/, cors({
-  origin: "http://localhost:5173",
+  credentials: true,
   methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
-  allowedHeaders: ["Content-Type", "Authorization"],
-  credentials: true
+  allowedHeaders: ["Content-Type", "Authorization"]
 }));
+
 
 app.use(express.json({ limit: "100mb" }));
 const PORT = process.env.PORT || 5000;

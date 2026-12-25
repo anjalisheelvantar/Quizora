@@ -18,8 +18,7 @@ import {
 } from "lucide-react";
 import "./AIGenerator.css";
 
-const API_URL = "http://localhost:5000/api";
-
+import { API_URL } from "../config";
 function AIGenerator() {
   const navigate = useNavigate();
 

@@ -31,8 +31,7 @@
 
     pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorker;
 
-    const API_URL = "http://localhost:5000/api";
-
+import { API_URL } from "../config";
     const suggestions = [
     "Explain the difference between SQL and NoSQL.",
     "What is artificial intelligence?",

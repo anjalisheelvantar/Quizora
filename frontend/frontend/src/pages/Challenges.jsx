@@ -23,8 +23,7 @@ import {
 } from "lucide-react";
 import "./Challenges.css";
 
-const API_URL = "http://localhost:5000/api";
-
+import { API_URL } from "../config";
 function Challenge() {
   const navigate = useNavigate();
   const token = localStorage.getItem("quizoraToken");

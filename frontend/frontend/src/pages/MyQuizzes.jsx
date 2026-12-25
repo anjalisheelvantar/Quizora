@@ -7,8 +7,7 @@ import {
 } from "lucide-react";
 import "./MyQuizzes.css";
 
-const API_URL = "http://localhost:5000/api";
-
+import { API_URL } from "../config";
 function MyQuizzes() {
   const navigate = useNavigate();
 
