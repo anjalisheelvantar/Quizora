@@ -132,16 +132,20 @@ if (!JWT_SECRET || JWT_SECRET === "replace_this_with_a_long_random_secret") {
   console.error("Please set a private JWT_SECRET in your .env file.");
   process.exit(1);
 }
-
-// MySQL connection pool
 const db = mysql.createPool({
   host: process.env.DB_HOST,
+  port: Number(process.env.DB_PORT || 3306),
   user: process.env.DB_USER,
   password: process.env.DB_PASSWORD,
   database: process.env.DB_NAME,
+
   waitForConnections: true,
   connectionLimit: 10,
-  queueLimit: 0
+  queueLimit: 0,
+
+  ssl: {
+    rejectUnauthorized: false
+  }
 });
 
 // ==========================================
@@ -5323,4 +5327,3 @@ async function startServer() {
 }
 
 startServer();
-
