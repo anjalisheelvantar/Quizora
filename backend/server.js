@@ -111,7 +111,15 @@ const allowedOrigins = [
 
 app.use(cors({
   origin: function (origin, callback) {
-    if (!origin || allowedOrigins.includes(origin)) {
+    const isVercelPreview =
+      origin &&
+      /^https:\/\/quizora-[a-z0-9-]+-anjali-s-n-s-projects\.vercel\.app$/.test(origin);
+
+    if (
+      !origin ||
+      allowedOrigins.includes(origin) ||
+      isVercelPreview
+    ) {
       callback(null, true);
     } else {
       callback(new Error("Not allowed by CORS"));
