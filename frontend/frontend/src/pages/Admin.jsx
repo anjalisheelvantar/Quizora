@@ -11,8 +11,7 @@ import {
 } from "lucide-react";
 import "./Admin.css";
 
-const API_URL = "/api";
-
+const API_URL = "https://quizora-backend-s42u.onrender.com/api";
 function Admin() {
   const navigate = useNavigate();
 
