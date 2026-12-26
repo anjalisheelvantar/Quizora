@@ -1303,6 +1303,7 @@ const [attempts] = await db.execute(
 // ==========================================
 
 // Get students who attempted this teacher's quizzes
+
 app.get(
   "/api/teacher/students",
   authenticateToken,
@@ -1316,19 +1317,26 @@ app.get(
             u.email,
             COUNT(DISTINCT qa.id) AS total_attempts,
             COUNT(DISTINCT qa.quiz_id) AS quizzes_attempted,
-            ROUND(AVG(qa.percentage), 2) AS average_percentage,
-            MAX(qa.percentage) AS best_percentage,
-MAX(COALESCE(qa.submitted_at, qa.started_at)) AS last_activity
-         FROM quiz_attempts qa
-         JOIN quizzes q ON q.id = qa.quiz_id
-         JOIN users u ON u.id = qa.student_id
-         WHERE q.teacher_id = ?
+            COALESCE(ROUND(AVG(qa.percentage), 2), 0) AS average_percentage,
+            COALESCE(MAX(qa.percentage), 0) AS best_percentage,
+            MAX(COALESCE(qa.submitted_at, qa.started_at)) AS last_activity
+         FROM users u
+         LEFT JOIN quiz_attempts qa
+            ON qa.student_id = u.id
+         LEFT JOIN quizzes q
+            ON q.id = qa.quiz_id
+            AND q.teacher_id = ?
+         WHERE u.role = 'student'
+           AND u.status = 'approved'
          GROUP BY u.id, u.name, u.email
-         ORDER BY last_activity DESC`,
+         ORDER BY u.name ASC`,
         [req.user.id]
       );
 
-      res.json({ success: true, students });
+      res.json({
+        success: true,
+        students
+      });
     } catch (error) {
       console.error("Teacher students error:", error);
       res.status(500).json({
@@ -1338,6 +1346,7 @@ MAX(COALESCE(qa.submitted_at, qa.started_at)) AS last_activity
     }
   }
 );
+
 
 // Get an individual student's profile and quiz history
 app.get(
